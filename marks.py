@@ -1,17 +1,23 @@
 def calculate_average(marks):
-    return sum(marks)/len(marks)
+    avg=sum(marks)/len(marks)
+    return avg
 
-if (calculate_average)>=90:
-    print("Grade A")
-elif(calculate_average)>=75:
-    print("Grade B")
-elif(calculate_average)>=50:
-    print("Grade C")
-else:
-    print("Fail")
-    
+def Grade(avg):
+        if avg>=90:
+            Grade='A'
+        elif avg>=75:
+            Grade='B'
+        elif avg>=50:
+            Grade='C'
+        else:
+             Grade='F'
+        return Grade
+
 if __name__=="__main__":
-    marks=float(input("Enter marks:"))
+    marks=[80,90,80,60]
     average=calculate_average(marks)
-    print("Average marks and Grade:",average)
+    grade=Grade(average)
+    print("Average marks :",average)
+    print("Grade :",grade)
+
         
